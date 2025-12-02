@@ -3,9 +3,10 @@ parquet-js:
   output: ckanext-parquet/%(version)s-parquet.js
   contents:
     - js/hyparquet.min.js
-  extra:
-    preload:
-      - base/main
+  # uncomment it if we will have CKAN js modules
+  # extra:
+  #   preload:
+  #     - base/main
 
 parquet-css:
   filter: cssrewrite

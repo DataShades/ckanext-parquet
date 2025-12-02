@@ -25,7 +25,7 @@ class ParquetPlugin(p.SingletonPlugin):
             "title": "Parquet View",
             "icon": "table",
             "schema": schema.get_preview_schema(),
-            "iframed": False,
+            "iframed": True,
             "default_title": "Parquet View",
             "default_description": "View Parquet files in a tabular format.",
         }

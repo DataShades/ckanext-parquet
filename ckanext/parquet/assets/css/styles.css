@@ -2,3 +2,5 @@
 .ckanext-datapreview #hyparquet-root .content {
     height: 700px;
 }
+/* we must be in an iframe to make it work properly */
+body {background-color: transparent;}
