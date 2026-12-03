@@ -8,6 +8,7 @@ Features:
 - View Parquet files directly in CKAN
 - Supports large files with infinite scrolling
 - Column sorting
+- Column filters: "Filter…" in a column's menu lists the distinct values with their row counts; the table then shows only the rows with the ticked values (filters on several columns combine with AND)
 - Metadata display
 
 ## Requirements
