@@ -2,7 +2,6 @@ import { ReactNode, useEffect, useState, useCallback } from "react";
 import Page, { PageProps } from "./Page.js";
 import Layout from "./Layout.js";
 
-import { sortableDataFrame } from "hightable";
 import { byteLengthFromUrl, parquetMetadataAsync } from "hyparquet";
 import { AsyncBufferFrom, asyncBufferFrom, parquetDataFrame } from "hyperparam";
 
@@ -25,7 +24,8 @@ export default function App({ fileUrl }: { fileUrl: string }): ReactNode {
 
         const asyncBuffer = await asyncBufferFrom(from);
         const metadata = await parquetMetadataAsync(asyncBuffer);
-        const df = sortableDataFrame(parquetDataFrame(from, metadata));
+        // Page adds sorting and filtering on top.
+        const df = parquetDataFrame(from, metadata);
 
         setPageProps({
           metadata,
